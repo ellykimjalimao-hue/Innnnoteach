@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.innoteach.HomeFragment"
+        android:label="Home" />
+    <fragment
+        android:id="@+id/modulesFragment"
+        android:name="com.example.innoteach.ModulesFragment"
+        android:label="Learn">
+        <argument
+            android:name="courseId"
+            app:argType="string"
+            android:defaultValue="@null"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.example.innoteach.QuizFragment"
+        android:label="Test">
+        <argument
+            android:name="courseId"
+            app:argType="string"
+            android:defaultValue="@null"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.example.innoteach.ProgressFragment"
+        android:label="Progress">
+        <argument
+            android:name="courseId"
+            app:argType="string"
+            android:defaultValue="@null"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/adminFragment"
+        android:name="com.example.innoteach.AdminFragment"
+        android:label="Admin" />
+</navigation>

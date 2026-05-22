@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "558856126810",
+    "project_id": "kimfirebase-97e93",
+    "storage_bucket": "kimfirebase-97e93.firebasestorage.app",
+    "database_url": "https://kimfirebase-97e93-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558856126810:android:305a108c373d612f7a7363",
+        "android_client_info": {
+          "package_name": "com.example.innoteach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWx2LpkHosN8pdpoPkMkIjGTZYGeQyEzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558856126810:android:8ed91b8b9af23a277a7363",
+        "android_client_info": {
+          "package_name": "com.example.myapplication7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWx2LpkHosN8pdpoPkMkIjGTZYGeQyEzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

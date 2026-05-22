@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6366F1</color>
+    <color name="colorPrimaryDark">#4F46E5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="quiz_text_color">#E2E8F0</color>
+
+    <!-- Custom Premium Palette -->
+    <color name="bg_dark_slate">#0F172A</color>
+    <color name="surface_card">#1E293B</color>
+    <color name="primary_accent">#6366F1</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="stroke_color">#334155</color>
+    <color name="success_color">#10B981</color>
+    <color name="danger_color">#EF4444</color>
+</resources>

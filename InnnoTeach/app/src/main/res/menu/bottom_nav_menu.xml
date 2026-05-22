@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Home" />
+    <item
+        android:id="@+id/modulesFragment"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Learn" />
+    <item
+        android:id="@+id/quizFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Test" />
+    <item
+        android:id="@+id/progressFragment"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Progress" />
+    <item
+        android:id="@+id/adminFragment"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Admin" />
+</menu>

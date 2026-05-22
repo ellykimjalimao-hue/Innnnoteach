@@ -1,0 +1,200 @@
+{
+  "courses": [
+    {
+      "id": "css",
+      "title": "Computer Systems Servicing (CSS)",
+      "description": "Professional guide for PC hardware assembly, networking setups, and server system configurations."
+    },
+    {
+      "id": "fbs",
+      "title": "Food and Beverage Services (FBS)",
+      "description": "Etiquette guide for table layout settings, napkins, and guest interaction standards."
+    },
+    {
+      "id": "driving",
+      "title": "Driving (NC II & NC III)",
+      "description": "Practical guide to traffic regulations, road safety indicators, and vehicle maintenance."
+    },
+    {
+      "id": "welding",
+      "title": "Shielded Metal Arc Welding (SMAW)",
+      "description": "Learn electrode specifications, safety precautions, and premium welding techniques."
+    }
+  ],
+  "modules": [
+    {
+      "id": "css_m1",
+      "courseId": "css",
+      "title": "PC Hardware Installation & Assembly",
+      "content": "Key Steps in Assembling a Personal Computer:\n\n1. ESD Safety: Wear an Anti-Static Wrist Strap connected to a grounded metal part to prevent Electrostatic Discharge (ESD) from damaging sensitive chips.\n2. CPU Installation: Locate pin 1 (marked by a golden triangle) on the CPU and align it with the triangle on the motherboard socket. Lower the retention arm carefully.\n3. Thermal Paste: Apply a pea-sized amount of thermal compound in the center of the CPU before mounting the heatsink. Do not spread it manually; pressure from the heatsink will distribute it.\n4. RAM Installation: Open the side clips on the DIMM slot. Push the RAM stick straight down until the clips automatically snap shut. Ensure dual-channel config by placing RAM in slots 2 and 4.\n5. Storage: Connect SATA drives via SATA data cables to the motherboard and SATA power cables to the Power Supply. For M.2 NVMe drives, insert into the slot at a 30-degree angle and secure with the tiny screw.\n6. BIOS Configuration: Boot the PC and press Del/F2. Go to the boot order menu to set your USB flash drive as priority to install the operating system."
+    },
+    {
+      "id": "css_m2",
+      "courseId": "css",
+      "title": "Local Area Network (LAN) Configuration",
+      "content": "Building and Configuring a Reliable Network:\n\n1. Cabling Standards: We use RJ-45 connectors with CAT5e or CAT6 cables. The T568B standard color order is: Orange-white, Orange, Green-white, Blue, Blue-white, Green, Brown-white, Brown.\n2. Cable Types: Use Straight-Through cables to connect different devices (e.g., PC to Switch). Use Crossover cables to connect similar devices (e.g., Switch to Switch, PC to PC).\n3. IP Addressing (IPv4): Subnetting helps segment the network. A Class C IP address (e.g., 192.168.1.50) typically uses a subnet mask of 255.255.255.0. \n4. Troubleshooting Commands: Use the Windows Command Prompt (cmd) to run:\n   - `ipconfig`: Displays your current IP address and gateway.\n   - `ping [IP]`: Sends packets to check connectivity with another host.\n   - `tracert [IP]`: Traces the path packets take to reach a destination."
+    },
+    {
+      "id": "css_m3",
+      "courseId": "css",
+      "title": "Server Configuration & Management",
+      "content": "Setting up Domain Controllers and Network Services:\n\n1. Active Directory Domain Services (AD DS): Allows central administration of network users. Install the AD role via Server Manager and promote the server to a Domain Controller.\n2. DNS (Domain Name System): Resolves human-readable domain names (e.g., company.local) to IP addresses. Ensure correct Forward and Reverse Lookup zones are created.\n3. DHCP (Dynamic Host Configuration Protocol): Automatically assigns IP addresses to client devices. Define a 'Scope' of IPs (e.g., 192.168.1.100 to 192.168.1.200) and set leases.\n4. File Sharing & Permissions: Use NTFS permissions to restrict access to folders. Combine Share Permissions and NTFS permissions for secure folder access."
+    },
+    {
+      "id": "fbs_m1",
+      "courseId": "fbs",
+      "title": "Fine Dining Table Setting Standards",
+      "content": "The Standard Cover Layout for Formal Dining:\n\n1. Dinner Plate: Placed in the center of the cover, exactly 1 inch from the edge of the table.\n2. Forks (Placed on the Left): Arranged in order of use from the outside in (e.g., Salad Fork on the outside, Dinner Fork on the inside next to the plate).\n3. Knives and Spoons (Placed on the Right): The Dinner Knife is placed closest to the plate with the cutting edge facing inward. The Soup Spoon is placed to the right of the knife.\n4. Glassware: The Water Goblet is placed directly above the dinner knife. Wine glasses are positioned to the right of the water goblet in order of service.\n5. Bread and Butter Plate: Placed to the upper left of the cover, above the forks, with the butter spreader resting diagonally on the plate."
+    },
+    {
+      "id": "fbs_m2",
+      "courseId": "fbs",
+      "title": "Artistic Napkin Folding Techniques",
+      "content": "Standard Napkin Styles for Elegant Events:\n\n1. Bishop's Hat (Mitre): Fold the napkin in half diagonally to form a triangle. Fold the bottom corners up to the peak. Flip the napkin over, turn down the bottom peak, and insert one corner into the other to secure the hat.\n2. Pyramid Fold: Fold the napkin in half diagonally. Fold the left and right corners up to meet the top point. Fold the napkin in half towards you, then lift the center to stand it up.\n3. Standing Fan: Fold the napkin accordion-style (1-inch pleats) leaving 3 inches unfolded. Fold in half, tuck the unfolded tail into the center pleats to create a kickstand, and open the fan."
+    },
+    {
+      "id": "fbs_m3",
+      "courseId": "fbs",
+      "title": "Service Etiquette & Guest Relations",
+      "content": "The Golden Rules of Restaurant Service:\n\n1. Greeting & Seating: Welcome guests with a warm smile and seat them within 30 seconds. Present the menu from the guest's right side.\n2. Order Taking: Write down orders clearly. Serve ladies and children first, then gentlemen. Repeat the order back to the guest to verify correctness.\n3. Serving Standards: Serve food from the guest's left side. Serve drinks, refilling, and clearing plates from the guest's right side.\n4. Complaint Handling (LAST Method): Listen to the customer, Apologize sincerely, Solve the problem immediately, and Thank them for bringing it to your attention."
+    },
+    {
+      "id": "driving_m1",
+      "courseId": "driving",
+      "title": "Essential Traffic Rules & Regulations",
+      "content": "Core Driving Principles and Road Safety Rules:\n\n1. Speed Limits: Maximum speed limits are 80-100 km/h on expressways, 80 km/h on open national highways, and 30-40 km/h in school zones or crowded residential streets.\n2. Right of Way: At intersections without signals, the vehicle that arrived first has priority. If two vehicles arrive at the same time, yield to the vehicle on your right.\n3. Pavement Markings:\n   - Single Dashed White Line: Lane changing and overtaking are allowed when safe.\n   - Solid White Line: Discourages lane changing; maintain your lane.\n   - Double Solid Yellow Line: Overtaking is strictly prohibited for vehicles in both directions.\n4. Yellow Box Junction: Never enter the box junction unless your exit is completely clear."
+    },
+    {
+      "id": "driving_m2",
+      "courseId": "driving",
+      "title": "Visual Classification of Road Signs",
+      "content": "Categorization of Traffic Road Signs:\n\n1. Regulatory Signs: Give instructions that drivers MUST obey. They are typically circular with a red border (e.g., Stop sign is an octagon, Yield sign is an inverted red triangle).\n2. Warning Signs: Alert drivers to hazards ahead. They are usually diamond-shaped with a yellow background and black symbols (e.g., Curve ahead, Pedestrian crossing, Narrow bridge).\n3. Guide / Information Signs: Provide directions, distances, and services. They are rectangular and colored green (highways), blue (services/hospitals), or brown (tourist spots)."
+    },
+    {
+      "id": "driving_m3",
+      "courseId": "driving",
+      "title": "Vehicle Inspection & BLOWBAGETS",
+      "content": "The Daily Preventive Maintenance Walk-Around Checklist:\n\n- B - Brakes: Check brake pedal feel and fluid level in the reservoir.\n- L - Lights: Test headlights, high beams, signal lights, brake lights, and hazard signals.\n- O - Oil: Pull dipstick, wipe clean, insert and pull again to check engine oil level.\n- W - Water: Check coolant level in the radiator overflow tank.\n- B - Battery: Inspect cable terminals for corrosion and clean loose contacts.\n- A - Air: Ensure correct tire pressure (PSI) and inspect tires for wear or punctures.\n- G - Gas: Check the fuel gauge to ensure you have enough fuel for the trip.\n- E - Engine: Listen for unusual sounds or vibrations when starting.\n- T - Tires: Check tire tread depth using the penny test.\n- S - Self: Ensure you are physically fit, well-rested, and emotional stable before driving."
+    },
+    {
+      "id": "welding_m1",
+      "courseId": "welding",
+      "title": "Shielded Metal Arc Welding (SMAW) Safety",
+      "content": "Before beginning SMAW welding, adhere to the following safety protocols:\n\n1. PPE: Always wear a welding helmet with filter lens shade 10-12, leather welding jacket, and heavy-duty gauntlets.\n2. Work Area: Ensure the workspace is completely dry. Remove all flammable substances like gasoline, solvents, or paper from the immediate vicinity.\n3. Ventilation: Work in a well-ventilated space or under a fume extractor hood to avoid inhaling toxic fumes from electrode coatings."
+    }
+  ],
+  "questions": [
+    {
+      "id": "css_q1",
+      "moduleId": "css_m1",
+      "text": "Which pin marker on a CPU must align with the socket triangle?",
+      "options": ["Pin 1 (Gold Triangle)", "Pin 4 (Red Circle)", "Any corner is fine", "Center Pin"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "css_q2",
+      "moduleId": "css_m1",
+      "text": "How should thermal paste be applied to the CPU?",
+      "options": ["Spread it evenly with a finger", "Apply a pea-sized amount in the center", "Coat the entire heatsink fan", "Thermal paste is not needed"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "css_q3",
+      "moduleId": "css_m2",
+      "text": "What is the correct T568B color standard order?",
+      "options": ["Green-white, Green, Orange-white, Blue", "Orange-white, Orange, Green-white, Blue, Blue-white, Green, Brown-white, Brown", "Brown, Brown-white, Green, Blue-white", "Orange, Orange-white, Blue, Blue-white"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "css_q4",
+      "moduleId": "css_m2",
+      "text": "Which ping command checks connectivity to a server?",
+      "options": ["ping [IP Address]", "ipconfig /all", "tracert [IP Address]", "nslookup"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "css_q5",
+      "moduleId": "css_m3",
+      "text": "What service automatically assigns IP addresses to network clients?",
+      "options": ["DNS", "DHCP", "Active Directory", "FTP"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "fbs_q1",
+      "moduleId": "fbs_m1",
+      "text": "Where is the dinner plate placed in a formal table cover?",
+      "options": ["To the left of the forks", "Directly in the center, 1 inch from table edge", "Above the soup spoon", "Next to the bread plate"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "fbs_q2",
+      "moduleId": "fbs_m1",
+      "text": "Where is the water goblet placed on the table?",
+      "options": ["To the left of the forks", "Directly above the dinner knife", "In the center of the plate", "Underneath the napkin"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "fbs_q3",
+      "moduleId": "fbs_m2",
+      "text": "Which napkin fold is shaped like a mitre?",
+      "options": ["Bishop's Hat", "Pyramid", "Standing Fan", "Rosebud"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "fbs_q4",
+      "moduleId": "fbs_m3",
+      "text": "On which side of the guest should food be served?",
+      "options": ["From the left side", "From the right side", "Directly from the front", "It does not matter"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "fbs_q5",
+      "moduleId": "fbs_m3",
+      "text": "What does the 'L' stand for in the LAST method for handling complaints?",
+      "options": ["Leave the table", "Listen carefully", "Laugh politely", "Log the complaint"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "driving_q1",
+      "moduleId": "driving_m1",
+      "text": "What does a double solid yellow line in the center of the road indicate?",
+      "options": ["Overtaking is allowed on both sides", "Overtaking is strictly prohibited for both directions", "It is a one-way street", "You can park your car here"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "driving_q2",
+      "moduleId": "driving_m1",
+      "text": "When two vehicles arrive at an uncontrolled intersection at the same time, who has the right-of-way?",
+      "options": ["The vehicle on the left", "The vehicle on the right", "The faster vehicle", "The larger vehicle"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "driving_q3",
+      "moduleId": "driving_m2",
+      "text": "What shape is a Stop sign?",
+      "options": ["Circular", "Triangle", "Octagon", "Diamond"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "driving_q4",
+      "moduleId": "driving_m2",
+      "text": "What type of traffic sign is an inverted red triangle?",
+      "options": ["Regulatory (Yield)", "Warning (Curve ahead)", "Information (Hospital)", "Guide (Exit)"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "driving_q5",
+      "moduleId": "driving_m3",
+      "text": "What does the letter 'O' stand for in the BLOWBAGETS checklist?",
+      "options": ["Odometer", "Oil", "Overheating", "Obstacles"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "welding_q1",
+      "moduleId": "welding_m1",
+      "text": "What is the recommended filter lens shade for SMAW welding?",
+      "options": ["Shade 4", "Shade 5-8", "Shade 10-12", "Shade 14+"],
+      "correctAnswerIndex": 2
+    }
+  ]
+}

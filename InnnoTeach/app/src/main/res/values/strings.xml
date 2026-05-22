@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">InnoTeach</string>
+    <string name="next_question">Next Question</string>
+
+    <!-- Home Fragment -->
+    <string name="welcome_back">Welcome Back! 👋</string>
+    <string name="tagline">Master your trade • Pass your certification</string>
+    <string name="choose_focus">Choose your focus:</string>
+    <string name="all_courses">All Courses</string>
+    <string name="css">CSS</string>
+    <string name="fbs">FBS</string>
+    <string name="driving">Driving</string>
+    <string name="course_css_title">Systems Servicing (CSS)</string>
+    <string name="course_css_desc">Hardware • Networks • Local Servers</string>
+    <string name="course_fbs_title">Food &amp; Beverage (FBS)</string>
+    <string name="course_fbs_desc">Table Setup • Napkin Fold • Dining Etiquette</string>
+    <string name="course_driving_title">Driving (NC II &amp; III)</string>
+    <string name="course_driving_desc">Road Rules • Signages • Maintenance</string>
+    <string name="training_actions">Training Actions</string>
+    <string name="btn_mock_assessment">🚀 Take Mock Assessment</string>
+    <string name="btn_progress">📊 View My Progress</string>
+    <string name="btn_start">Start</string>
+
+    <!-- Admin Fragment -->
+    <string name="admin_console">🛠️ Admin Console</string>
+    <string name="admin_desc">Manage course offerings, modules, &amp; directory</string>
+    <string name="logout">Logout</string>
+    <string name="create_course">🆕 Create New Course</string>
+    <string name="hint_course_title">Course Title (e.g., Graphic Design)</string>
+    <string name="hint_course_id">Course ID (e.g., design_101)</string>
+    <string name="save_course">Save Course</string>
+    <string name="add_module">📘 Add New Module</string>
+    <string name="hint_parent_course">Select Parent Course</string>
+    <string name="hint_module_title">Module Title</string>
+    <string name="hint_module_content">Learning Content / Description</string>
+    <string name="save_module">Save Module</string>
+    <string name="add_question">❓ Add Assessment Question</string>
+    <string name="hint_parent_module">Select Parent Module</string>
+    <string name="hint_q_text">Question Text</string>
+    <string name="options_list">Options List</string>
+    <string name="hint_opt1">Option 1</string>
+    <string name="hint_opt2">Option 2</string>
+    <string name="hint_opt3">Option 3</string>
+    <string name="hint_opt4">Option 4</string>
+    <string name="hint_correct_opt">Correct Option</string>
+    <string name="save_question">Save Question</string>
+    <string name="curriculum_manager">📂 Active Curriculum Manager</string>
+    <string name="hint_student_search">Search students by username or email...</string>
+
+    <!-- Login Activity -->
+    <string name="learn_test_master">🌟 Learn • Test • Master Competency</string>
+    <string name="hint_email">Username or Email</string>
+    <string name="hint_password">Password</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="create_account_link">New to InnoTeach? Create account</string>
+    <string name="demo_credentials">💡 Demo credentials at bottom info banner</string>
+    <string name="student_demo">🔑 Student: test@innoteach.com / 123456</string>
+    <string name="admin_demo">⚙️ Admin: admin / admin123</string>
+
+    <!-- Quiz Fragment -->
+    <string name="competency_assessment">📝 Competency Assessment</string>
+    <string name="assessment_desc">Select a specific trade program to start a practice assessment test</string>
+    <string name="active_quiz">Active Quiz</string>
+    <string name="quit">Quit</string>
+    <string name="img_desc_question">Question Context Image</string>
+
+    <!-- Progress Fragment -->
+    <string name="learning_dashboard">📊 Learning Dashboard</string>
+    <string name="progress_desc">Track your test performance and competency completion</string>
+    <string name="latest_performance">LATEST TEST PERFORMANCE</string>
+    <string name="loading_details">Loading assessment details...</string>
+    <string name="competency_progress">Topic Competency Progress</string>
+    <string name="css_progress_desc">Installing &amp; Configuring Motherboards</string>
+    <string name="driving_progress_desc">Traffic Signals &amp; Road Signage Recognition</string>
+
+    <!-- Modules Fragment -->
+    <string name="learn_center">📚 Learn Center</string>
+    <string name="learn_center_desc">Explore topics, review materials, and expand competency</string>
+
+    <!-- Item/Dialog common -->
+    <string name="default_emoji">📖</string>
+    <string name="not_started">Not Started</string>
+    <string name="arrow_next">❯</string>
+    <string name="close">Close</string>
+    <string name="mark_studied">Mark as Studied</string>
+    <string name="student_profile">👤 Student Profile</string>
+    <string name="profile_desc">Detailed stats and account management</string>
+    <string name="assessment_history">📊 Assessment History</string>
+    <string name="promote_admin">PROMOTE TO ADMIN</string>
+    <string name="delete_user">DELETE USER ACCOUNT</string>
+    <string name="create_account">🆕 Create Account</string>
+    <string name="join_innoteach">Join InnoTeach as a student to track progress</string>
+    <string name="register">REGISTER ACCOUNT</string>
+    <string name="view_student_details">View Student Details</string>
+
+</resources>
